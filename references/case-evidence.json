@@ -1,0 +1,56 @@
+{
+  "case": "CRH2C 2071 / 2089 / coupled",
+  "target": {
+    "minecraft": "1.21.1",
+    "mtr": "4.1.0-beta.2",
+    "fabric_jar_sha1": "d7ba5e7371c45514fb58156fe16d971a4e32d788"
+  },
+  "revision": 6,
+  "evidence_dates": [
+    "2026-10-23",
+    "2026-10-24"
+  ],
+  "static_counts": {
+    "builtin_sound_events": 9,
+    "schema_objects": 1663,
+    "native_floors": 40,
+    "native_doorways": 120,
+    "door_parts": 120,
+    "cars": 32,
+    "parts": 404,
+    "material_texture_references": 53,
+    "packs": 3,
+    "priority_orders": 6
+  },
+  "original_geometry_groups": 404,
+  "ordinary_joints": 28,
+  "coupled_cab_joints": 1,
+  "door_simulation": {
+    "cars": 32,
+    "doors": 120,
+    "floors": 40,
+    "side_cases": 1920,
+    "game_tested": false
+  },
+  "cab_simulation": {
+    "cabs": 8,
+    "routes": 48,
+    "game_tested": false
+  },
+  "r6_preservation": {
+    "passed": true,
+    "revision": 6,
+    "cab_floors_added": 8,
+    "changed_entries": 19,
+    "unchanged_entries": 236,
+    "all_visual_assets_registry_and_existing_doorways_unchanged": true,
+    "game_tested": false
+  },
+  "historical_initial_revision_heap_observation": {
+    "heap_used_gb": 4.71,
+    "registered_vehicles": 439,
+    "applies_to": "initial revision only, isolated test instance"
+  },
+  "full_r6_game_acceptance_completed": false,
+  "note": "Historical project report summary; no source models, media, jars, user paths or live-server claims included."
+}

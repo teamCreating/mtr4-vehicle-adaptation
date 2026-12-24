@@ -1,0 +1,4 @@
+interface:
+  display_name: "MTR 3 / 4 车辆制作与修车"
+  short_description: "制作和修复 MTR 3 与 4 车包，排查 NTE 动画、轮轨、车门及光影问题"
+  default_prompt: "请使用 $mtr-vehicle-workshop 检查我的车型、资源包与日志，按目标 MTR 版本制作或修复，保留原件，分别说明静态检查和游戏实测结果。"
